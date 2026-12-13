@@ -1,0 +1,39 @@
+header img{
+    margin-right: 12px;
+}
+
+header span {
+    margin-right: 16px; 
+  }
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 100px;
+    background-color: #FFFFFF;
+    color: #0c0101;
+  }
+
+  header .search {
+    font-size: 18px;
+  }
+
+  .banner img {
+    width: 100%;
+    display: block;
+  }
+
+  .banner h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 500;
+  }
+
+  .banner p {
+    max-width: 700px;   
+    margin-left: auto;
+    margin-right: auto; 
+    text-align: center; 
+  }
