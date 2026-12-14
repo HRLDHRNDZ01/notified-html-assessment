@@ -37,3 +37,165 @@ header{
     margin-right: auto; 
     text-align: center; 
   }
+
+.news {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  padding: 50px 100px;
+  text-align: center;
+}
+
+.news h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.news-list {
+  display: flex;
+  gap: 40px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.news-list article {
+  flex: 1;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding-bottom: 16px;
+}
+
+.news-date {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.news-list p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.news-list a {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.view-all {
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.events {
+  display: flex;
+  gap: 60px;
+  background-color: #ffffff;
+  padding: 50px 100px;
+  align-items: flex-start;
+}
+
+.ceo {
+  flex: 1;
+}
+
+.ceo h2,
+.events-list h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.ceo img {
+  width: 100%;
+  display: block;
+}
+
+.ceo a {
+  display: block;
+}
+
+.events-list {
+  flex: 1;
+  text-align: left;
+}
+
+.event-item {
+  margin-bottom: 20px;
+}
+
+.event-date {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.event-title {
+  font-size: 14px;
+  color: #333333;
+}
+
+.filings {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  padding: 50px 100px;
+  text-align: center;
+}
+
+.filings h2 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.filing-row {
+  display: flex;
+  text-align: left;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+  gap: 20px;
+}
+
+.filing-row span:nth-child(1) {
+  width: 120px;
+}
+
+.filing-row span:nth-child(2) {
+  width: 160px;
+}
+
+.filing-row span:nth-child(3) {
+  flex: 1;
+}
+
+.filing-row span:nth-child(4) {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.filing-head {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.filing-views {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.filing-views a {
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 4px 8px;
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.filings .view-all {
+  display: inline-block;
+  margin-top: 30px;
+}
