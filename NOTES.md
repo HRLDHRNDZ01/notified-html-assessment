@@ -29,3 +29,8 @@ About 8 hours (1 + 1 + 4 + 2)
 - Screenshots from PDF
 - YouTube (for CEO video link)
 - Chrome device mode (phone / tablet testing)
+
+## Languages / libraries
+- HTML – page structure and content
+- CSS – layout (flexbox), styling, and responsive media queries
+- JavaScript – footer form validation only (check email and Agree checkbox on submit; no AJAX, no frameworks/libraries)

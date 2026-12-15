@@ -9,7 +9,7 @@ header span {
 header{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     padding: 16px 100px;
     background-color: #FFFFFF;
     color: #0c0101;
@@ -17,6 +17,8 @@ header{
 
   header .search {
     font-size: 18px;
+    margin-left: 24px;
+    margin-right: 0;
   }
 
   .banner img {
@@ -321,7 +323,7 @@ header{
   }
 
   header .search {
-    margin-left: auto;
+    margin-left: 16px;
   }
 
   .news,
