@@ -4,7 +4,6 @@ Responsive company/investor relations page based on the provided mock-up.
 
 ## How to run
 1. Open `index.html` in a browser
-   (or use Live Server in VS Code)
 
 ## Project structure
 - `index.html` – page content
